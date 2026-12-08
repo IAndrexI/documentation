@@ -164,3 +164,14 @@ The wake signal transmits a standard raw UDP broadcast containing an Ethernet sy
 $$\text{Packet} = \underbrace{\text{FF FF FF FF FF FF}}_{\text{6 Bytes Sync}} + \underbrace{\text{MAC} + \text{MAC} + \dots + \text{MAC}}_{\text{MAC Address repeated 16 times (96 Bytes)}}$$
 
 Total frame size is exactly 102 bytes broadcasted to destination UDP port `9`.
+
+
+---
+
+## ChatGPT History Sync (`#42 Ch`) & Ecosystem Catalog
+
+![ChatGPT History Sync](../../assets/elements/chatgpt-history.svg){ width="72" }
+
+- **Path:** `C:\Users\Andre\.gemini\antigravity\scratch\chatgpt_history`
+- **Purpose:** Exports full ChatGPT conversation history and indexes conversations and writing style into Qdrant / `aiVault` memory.
+- **Authoritative Catalog:** `aiVault/ECOSYSTEM.md` maintains the full 44-element Protutech Periodic Table inventory for AI agents.

@@ -15,8 +15,8 @@ extra_javascript:
 theme:
   name: material
   language: en
-  favicon: assets/protutech-logo.svg
-  logo: assets/protutech-logo.svg
+  favicon: assets/elements/protutech-docs.svg
+  logo: assets/elements/_suite.svg
   palette:
     # Default to Obsidian Dark Mode with Cyan accents
     - scheme: slate
@@ -78,15 +78,35 @@ nav:
       - Software Applications: presentation/applications.md
       - Autonomous AI & Vector Memory: presentation/aivault.md
       - Cryptographic Security Vault: presentation/security.md
+  - Windows Workstation Node:
+      - Architecture & Running Daemons: apps/workstation/overview.md
+      - Kryptex Sleep Companion & Overlay: apps/workstation/kryptex-autosleep.md
+      - Hermes Autonomous Agent Gateway: apps/workstation/hermes-agent.md
+      - Sunshine 4K Game Streaming: apps/workstation/sunshine-streaming.md
+      - Virtual Desktop Hotkey Blocker: apps/workstation/windows-desktop-tool.md
+      - Browser Extensions Suite: apps/workstation/browser-extensions.md
   - Software Applications:
       - Protutech Suite Dashboard:
           - Architecture & Core System: apps/protutechdash/index.md
+          - Periodic Table Logo Suite: apps/protutechdash/periodic-logos.md
           - Subfolder & Module Anatomy: apps/protutechdash/structure.md
           - Bridge & Security Subsystem: apps/protutechdash/security.md
       - CS2 Tactical Stratbook:
           - Tactical Engine & Architecture: apps/cs2nades/index.md
           - Vue 3 & Pinia Hierarchy: apps/cs2nades/components.md
           - Physics & Coordinate Engine: apps/cs2nades/physics.md
+      - Anime AI Agent Companion:
+          - Multi-Modal Pipeline & Live2D: apps/anime-ai-agent/index.md
+      - Tower of Habits (RPG Platform):
+          - Citadel of Ascension Architecture: apps/tower-of-habits/index.md
+      - Auto Loot & Drops Claimer:
+          - Zero-Telemetry Game Claimer: apps/auto-loot-claimer/index.md
+      - SnapStreak Automation Suite:
+          - Android App & Playwright LXC: apps/snapstreak/index.md
+      - Minecraft Server Converter:
+          - AST Mod Stripper & Tuning: apps/mc-server-converter/index.md
+      - Apple-Style Portfolio Showcase:
+          - Keynote UI & Realistic Mockups: apps/portfolio/index.md
       - ProtutechChat & Matrix Engine:
           - Unified Communications Hub: apps/protutechchat/index.md
           - Services & State Machine: apps/protutechchat/modules.md
@@ -96,9 +116,11 @@ nav:
           - Mem0 Vector Memory & Qdrant RAG: apps/aivault/memory.md
       - Ecosystem Services:
           - proxDiscord & Proxmox RPC: apps/services/proxdiscord.md
+          - Discord Selective Matrix Sync: apps/services/discordapi.md
           - DNSfilters Automated CI/CD: apps/services/dnsfilters.md
           - Pelican Gaming Panel & Wings: apps/services/pelican.md
           - Navidrome & Soulseek Audio: apps/services/media.md
+          - Voron 2.4 CoreXY 3D Printer: apps/services/voron.md
   - Codebase Deep Dive:
       - Architecture & File Catalog: code/index.md
       - Protutech Suite Dashboard:
@@ -126,7 +148,7 @@ nav:
           - "proxmox_rpc.py (Hypervisor Telemetry)": code/infra/proxmox-rpc-py.md
   - Infrastructure & Homelab:
       - Proxmox VE 9.2 Cluster: infra/proxmox.md
-      - Live Proxmox Inventory: infra/proxmox-live-inventory.md
+      - Live Cluster & Service Inventory: infra/proxmox-live-inventory.md
       - Cloudflare Zero Trust Ingress: infra/networking.md
       - Multidrive Envelope Encryption: infra/security.md
   - Concepts & Architectural Standards:

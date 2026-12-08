@@ -88,7 +88,7 @@ graph LR
     UI["OpenWebUI (LXC 104)"] --> Mem0["Mem0 Memory Gateway"]
     Mem0 <--> Qdrant["Qdrant Vector Database"]
     UI -->|2.5 GbE Private LAN| GPU["Dedicated GPU Node (CUDA Tensor Cores)"]
-    GPU --> Models["Llama 3.3 70B & Dolphin Mistral 7B"]
+    GPU --> Models["Llama 3.3 70B & DeepSeek-V2 MoE"]
 ```
 
 - **Data Sovereignty**: Zero queries or chat messages leave the internal network.
@@ -96,6 +96,70 @@ graph LR
 - **High Throughput**: Exceeds 80 tokens per second on 7B models over a 2.5 GbE backplane.
 
 [Read aiVault Guide](../apps/aivault/index.md)
+
+</div>
+
+<div class="pt-slide" data-title="Anime AI Agent Companion" markdown="1">
+
+## Slide 5: Anime AI Agent & Live2D Companion
+
+A real-time multi-modal companion orchestrating computer vision, local speech transcription, neural reasoning, and Live2D mesh deformation.
+
+```mermaid
+graph LR
+    Cam["Webcam (OpenCV Motion Delta)"] --> Brain["Local LLM Brain (DeepSeek-V2 / Qwen2.5)"]
+    Mic["Whisper STT (large-v3-turbo)"] --> Brain
+    Brain --> TTS["Neural Voice (Kokoro / GPT-SoVITS)"]
+    Brain --> VTS["VTube Studio API (Live2D Morph Mesh)"]
+```
+
+- **Motion-Triggered Vision**: Only processes room frames when pixel luminance delta exceeds 12% to preserve GPU thermals.
+- **Emotion State Machine**: Structured tags (`[EMOTE: blush]`) dynamically actuate Live2D expressions via WebSockets.
+
+[Read Anime AI Agent Guide](../apps/anime-ai-agent/index.md)
+
+</div>
+
+<div class="pt-slide" data-title="Tower of Habits RPG" markdown="1">
+
+## Slide 6: Tower of Habits: Citadel of Ascension
+
+A self-hosted retro pixel-art RPG productivity and wellness platform built on a 100% positive-reinforcement philosophy.
+
+```mermaid
+graph TD
+    Actions["Real-Life Accomplishments (Walking, Cooking, Studying)"] --> Express["API Gateway (:3000)"]
+    Express --> XP["Instant Gold & Ascension XP"]
+    Express --> Grocy["Grocy ERP Sync (Pantry & Fridge Stock)"]
+    Express --> Workout["Equipment-Aware Dungeon (Balance Board & Dumbbells)"]
+    XP --> Tower["Deterministic Infinite Floor Climb (10,000+ Levels)"]
+```
+
+- **Zero HP Penalty**: Pausing activities causes zero character damage or setbacks.
+- **Grocy ERP Integration**: Cooking meals decrements live pantry items via self-hosted Grocy API.
+
+[Read Tower of Habits Guide](../apps/tower-of-habits/index.md)
+
+</div>
+
+<div class="pt-slide" data-title="Workstation Daemons & Power Engine" markdown="1">
+
+## Slide 7: Windows Workstation Daemons & Real-Idle Hook
+
+Coordinating background daemons, 4K game streaming, Discord RPC telemetry, and dual-GPU power conservation.
+
+```mermaid
+graph LR
+    WinHook["Win32 Real-Idle Hook (>2px Filter)"] --> DPMS["DPMS Display Standby (No GPU Halting)"]
+    Mining["Kryptex Mining Daemons (CUDA)"] --> DPMS
+    proxDiscord["proxDiscord Engine (:8989)"] --> RPC["Discord Profile Rich Presence"]
+    Sunshine["Sunshine NVENC (:47984)"] --> Stream["Moonlight 4K/120Hz Streaming"]
+```
+
+- **Huion/Gamepad Noise Filtering**: Filters out high-frequency digitizer polling to eliminate false wakeups.
+- **Multi-Screen Telemetry**: Auto-rotates Proxmox metrics, game detection, mining stats, and ping to Discord profile.
+
+[Read Workstation Overview](../apps/workstation/overview.md)
 
 </div>
 

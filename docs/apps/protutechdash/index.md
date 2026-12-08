@@ -1,6 +1,6 @@
 # Protutech Suite Launcher & Cockpit
 
-**ProtutechDash** is the primary entry point and central application cockpit for the entire Protutech self hosted homelab ecosystem. Inspired by high-density professional suites (such as Adobe Creative Cloud Desktop and Bloomberg Terminal dashboards), it unifies web microservices, isolated embedded web apps, and native desktop executables into a single, cohesive, glassmorphic workspace.
+**ProtutechDash** (Periodic Table Edition v2.1.0) is the primary entry point and central application cockpit for all **44** applications in the Protutech self-hosted homelab ecosystem. Driven by `data/elements.json`, it organizes every Cloudflare Tunnel, Localhost, LAN, Desktop, and GitHub app into 7 color-coded periodic families with flexible endpoint routing and a unified [Periodic Table Logo Suite](periodic-logos.md) derived from the ProtutechChat Cloud "P" mark.
 
 [View Applications Presentation Deck](../../presentation/applications.md)
 

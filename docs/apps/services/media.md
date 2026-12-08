@@ -147,3 +147,14 @@ zfs set compression=zstd-3 tank-zfs/music
 - **`recordsize=1M`**: Matching the record size to 1 MB allows the storage controller to read entire audio tracks in a fraction of the I/O operations required by standard 128 KB blocks, reducing drive head thrashing on spinning disks.
 - **`atime=off`**: Disables access-time metadata writes every time a track is listened to, preventing unnecessary write wear.
 - **Cross-Container Bind Mount**: The dataset is mounted directly into container 103 via Proxmox mountpoint configuration (`mp0: /tank/music,mp=/music`), avoiding network filesystem (NFS/SMB) latency overhead.
+
+
+---
+
+## ProtuSound (`#40 So` — `musicServer`)
+
+![ProtuSound](../../assets/elements/protusound.svg){ width="72" }
+
+- **Repository:** `https://github.com/IAndrexI/musicServer`
+- **Local Path:** `C:\Users\Andre\.gemini\antigravity\scratch\musicServer`
+- **Architecture:** 2-service self-hosted music automation and streaming stack combining **Jellyfin** (`:8096`) and **ProtuSound** (`:8008`, SoulSync with embedded `slskd`), 4-source taste sync (ListenBrainz, Last.fm, YouTube, Spotify), and 1-step Proxmox LXC deployment.
