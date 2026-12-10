@@ -10,6 +10,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/presentation.js
+  - https://iandrexi.github.io/protutechdash/embed/protutech-launcher.js
 
 # Theme Configuration
 theme:
