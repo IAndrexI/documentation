@@ -1,7 +1,7 @@
 # Proxmox Cluster Live Container Inventory
 
 This inventory page is automatically synchronized with Proxmox VE hypervisor state and GitHub.
-**Last Sync Timestamp:** `2026-12-12 21:16:26 UTC`
+**Last Sync Timestamp:** `2026-12-13 10:49:18 UTC`
 
 ---
 
@@ -17,6 +17,7 @@ This inventory page is automatically synchronized with Proxmox VE hypervisor sta
 
 | Repository | Description | Last Updated | Default Branch |
 | :--- | :--- | :--- | :--- |
+| [robloxExt](https://github.com/IAndrexI/robloxExt) | Homelab service component | `2026-12-13` | `main` |
 | [musicServer](https://github.com/IAndrexI/musicServer) | Homelab service component | `2026-12-07` | `main` |
 | [ytmod](https://github.com/IAndrexI/ytmod) | Homelab service component | `2026-11-22` | `main` |
 | [darkextension](https://github.com/IAndrexI/darkextension) | Homelab service component | `2026-11-20` | `main` |
@@ -31,4 +32,3 @@ This inventory page is automatically synchronized with Proxmox VE hypervisor sta
 | [SC](https://github.com/IAndrexI/SC) | Homelab service component | `2026-10-31` | `main` |
 | [minecraftserver](https://github.com/IAndrexI/minecraftserver) | Homelab service component | `2026-10-13` | `main` |
 | [proxDiscord](https://github.com/IAndrexI/proxDiscord) | rpcDiscord | `2026-10-09` | `main` |
-| [General-projects](https://github.com/IAndrexI/General-projects) | First basic website Html+css | `2026-10-09` | `main` |
