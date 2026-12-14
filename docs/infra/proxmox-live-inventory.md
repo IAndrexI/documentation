@@ -1,7 +1,7 @@
 # Proxmox Cluster Live Container Inventory
 
 This inventory page is automatically synchronized with Proxmox VE hypervisor state and GitHub.
-**Last Sync Timestamp:** `2026-12-13 10:49:18 UTC`
+**Last Sync Timestamp:** `2026-12-14 02:55:49 UTC`
 
 ---
 
