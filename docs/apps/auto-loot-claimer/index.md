@@ -79,3 +79,11 @@ wscript.exe run-background.vbs
 - Intercepts Discord user quest state via local client RPC.
 - Emulates required background game activity to progress quest completion timers without launching heavy 3D titles.
 - Automatically claims the reward upon timer completion and notifies the user via Discord webhook.
+
+---
+
+## 5. Recent Updates (`dropsClaim` — December 2026)
+
+- **Steam-Aware Auto-Mining Queue:** Prioritizes campaigns matching owned Steam games with ending-soonest ranking, badge deprioritization, non-blocking Steam cache, and a draggable queue list.
+- **Hardened Store Claimers & Twitch Mining:** Fixed Prime/GOG/Epic CDP store auto-claimers, native Twitch Inventory tab claiming, stalled player recovery, Chromium startup reload/restart loop fix, and restored Twitch device login.
+- **Dashboard & Desktop Ergonomics:** Grid/Compact/List views, native desktop store app launch with web fallback, accurate campaign cover icons/reward thumbnails, Periodic Table branding, and embedded Protutech Hub switcher.

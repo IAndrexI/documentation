@@ -84,6 +84,7 @@ nav:
       - Kryptex Sleep Companion & Overlay: apps/workstation/kryptex-autosleep.md
       - Hermes Autonomous Agent Gateway: apps/workstation/hermes-agent.md
       - Sunshine 4K Game Streaming: apps/workstation/sunshine-streaming.md
+      - ProtuBlox (Roblox Overlay & AI): apps/workstation/protublox.md
       - Virtual Desktop Hotkey Blocker: apps/workstation/windows-desktop-tool.md
       - Browser Extensions Suite: apps/workstation/browser-extensions.md
   - Software Applications:
@@ -121,6 +122,8 @@ nav:
           - DNSfilters Automated CI/CD: apps/services/dnsfilters.md
           - Pelican Gaming Panel & Wings: apps/services/pelican.md
           - Navidrome & Soulseek Audio: apps/services/media.md
+          - NoteScanner (Seafile Sync): apps/services/notescanner.md
+          - PackHub (Modpack Manager): apps/services/packhub.md
           - Voron 2.4 CoreXY 3D Printer: apps/services/voron.md
   - Codebase Deep Dive:
       - Architecture & File Catalog: code/index.md

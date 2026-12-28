@@ -112,7 +112,16 @@ Collaboration rooms support live shared drawing, strategy cards, and cursor trac
 
 ---
 
-## 5. Navigation & Subguides
+## 5. Recent Updates (December 2026)
+
+- **1:1 Radar/GSI Coordinate Accuracy & Capture Studio:** Fixed 1:1 radar/GSI coordinate projection, added a built-in 1-button lineup capture studio and video recorder, and simplified website/CS2 sync.
+- **Interactive Bomb Damage Radius Calculator:** Simulates CS2 shockwave wall-occlusion bomb damage and cover survival using `Float64` Dijkstra propagation with extracted radar wall/box cover masks and hallway blast channeling.
+- **Custom Callout Studio:** Removed default callouts in favor of a strict in-bounds custom shape drawing studio.
+- **Hub Integration:** Embedded the Protutech Hub switcher and Periodic Table branding assets.
+
+---
+
+## 6. Navigation & Subguides
 
 - [**Vue 3 & Pinia Hierarchy**](components.md): Component breakdown, modals, views, and store data contracts.
 - [**Vector Physics & Radar Calibration**](physics.md): Mathematical formulas for world-to-minimap conversion and cubic Bézier curve calculation.

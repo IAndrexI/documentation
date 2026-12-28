@@ -196,3 +196,37 @@ proxy_set_header Connection "upgrade";
 1. **Zero Open Router Ports**: Standard port forwarding (NAT rules opening ports 80 and 443 to the world) is completely disabled on our residential gateway. Shodan, Censys, and automated bot scanners cannot detect our IP address.
 2. **DDoS Absorption**: Layer 3, 4, and 7 DDoS floods are absorbed across Cloudflare's massive global Anycast edge capacity (over 300 Tbps) before ever reaching our home ISP connection.
 3. **Encrypted Egress Multiplexing**: Even if our ISP connection rotates IP addresses dynamically, the outbound QUIC tunnel automatically renegotiates connections without service interruption.
+
+---
+
+## 6. Local Reverse Proxy (`*.home.protutech.vip` via Caddy)
+
+In addition to public Cloudflare Argo Tunnels, internal LAN traffic uses a **Caddy** reverse proxy (`protutech-local-proxy`) with **Cloudflare DNS-01** wildcard TLS certificates (`*.home.protutech.vip`) for clean, portless local HTTPS even offline or at full LAN speed.
+
+| Local HTTPS Host | Upstream Target | Category |
+| :--- | :--- | :--- |
+| `router.home.protutech.vip` | `http://192.168.0.1:80` | Core Infrastructure |
+| `proxmox.home.protutech.vip` | `https://192.168.0.2:8006` | Core Infrastructure |
+| `adguard.home.protutech.vip` | `http://192.168.0.118:80` | Core Infrastructure |
+| `net.home.protutech.vip` | `https://192.168.0.89:443` | Core Infrastructure |
+| `homelable.home.protutech.vip` | `http://192.168.0.162:3000` | Local-Only Service |
+| `qdrant.home.protutech.vip` | `http://192.168.0.250:6333` | AI / Vector Memory |
+| `sc.home.protutech.vip` | `http://192.168.0.240:8080` | SnapStreak Automation |
+| `soulsync.home.protutech.vip` | `http://192.168.0.128:8008` | ProtuSound / SoulSync |
+| `music.home.protutech.vip` | `http://192.168.0.128:8096` | Jellyfin Music |
+| `media.home.protutech.vip` | `http://192.168.0.217:8096` | Jellyfin Media |
+| `weekly.home.protutech.vip` | `http://192.168.0.101:8080` | Drops / Weekly Claimer |
+| `vw.home.protutech.vip` | `http://192.168.0.56:8000` | Vaultwarden (LAN Mirror) |
+| `mini-qr.home.protutech.vip` | `http://192.168.0.60:80` | Mini-QR (LAN Mirror) |
+| `portfolio.home.protutech.vip` | `http://192.168.0.68:80` | Portfolio (LAN Mirror) |
+| `discopanel.home.protutech.vip` | `http://192.168.0.119:8080` | Game Panel (LAN Mirror) |
+| `seafile.home.protutech.vip` | `http://192.168.0.122:80` | Seafile (LAN Mirror) |
+| `docs.home.protutech.vip` | `http://192.168.0.188:8085` | Docs Portal (LAN Mirror) |
+| `nade.home.protutech.vip` | `http://192.168.0.194:8080` | CS2Nades (LAN Mirror) |
+| `immich.home.protutech.vip` | `http://192.168.0.212:2283` | Immich (LAN Mirror) |
+| `chat.home.protutech.vip` | `http://192.168.0.226:80` | ProtutechChat (LAN Mirror) |
+| `pc.home.protutech.vip` | `http://192.168.0.28:8989` | Workstation proxDiscord |
+| `quest.home.protutech.vip` | `http://192.168.0.28:3847` | Workstation Quest Auto |
+| `ollama.home.protutech.vip` | `http://192.168.0.28:11434` | Workstation Ollama |
+| `sunshine.home.protutech.vip` | `https://192.168.0.28:47990` | Workstation Sunshine |
+| `dash.home.protutech.vip` | `http://192.168.0.28:49152` | Workstation ProtutechDash |

@@ -106,7 +106,14 @@ graph TD
 
 ---
 
-## 5. Navigation & Subguides
+## 5. Recent Updates (v3.0 Bridge & Hub Switcher)
+
+- **Unified v3.0 Bridge Daemon:** Consolidated local companion IPC, fixed cockpit and launch APIs, and standardized the Start Menu workstation hub with service toggles and themes.
+- **Embedded Protutech Hub Switcher:** Upgraded the Periodic Table switcher script (`https://iandrexi.github.io/protutechdash/embed/protutech-launcher.js`) and deployed it across ecosystem repositories including Docs, CS2Nades, NoteScanner, PackHub, ProtuSound, DropsClaim, SnapStreak, and Portfolio.
+
+---
+
+## 6. Navigation & Subguides
 
 - [**Subfolder & Module Anatomy**](structure.md): Deep-dive file trees, directory hierarchy, and module responsibilities.
 - [**Bridge & Security Subsystem**](security.md): Native Windows protocol handler, IPC, and security guard telemetry.

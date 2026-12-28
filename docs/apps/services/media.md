@@ -157,4 +157,5 @@ zfs set compression=zstd-3 tank-zfs/music
 
 - **Repository:** `https://github.com/IAndrexI/musicServer`
 - **Local Path:** `C:\Users\Andre\.gemini\antigravity\scratch\musicServer`
-- **Architecture:** 2-service self-hosted music automation and streaming stack combining **Jellyfin** (`:8096`) and **ProtuSound** (`:8008`, SoulSync with embedded `slskd`), 4-source taste sync (ListenBrainz, Last.fm, YouTube, Spotify), and 1-step Proxmox LXC deployment.
+- **Architecture:** 2-service self-hosted music automation and streaming stack combining **Jellyfin** (`:8096`, `music.home.protutech.vip`) and **ProtuSound** (`:8008`, `soulsync.home.protutech.vip`, SoulSync with embedded `slskd`), 4-source taste sync (ListenBrainz, Last.fm, YouTube, Spotify), Symfonium/Watch support, and a 1-step Debian 12 Proxmox LXC installer (Node.js 24 + Deno).
+- **Recent Updates (December 2026):** Added webui player music routes, custom ProtuSound branding, Periodic Table assets, and embedded Protutech Hub switcher.

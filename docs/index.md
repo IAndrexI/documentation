@@ -135,13 +135,29 @@ graph TD
 
     [View Automation Suite](apps/snapstreak/index.md)
 
--   **Minecraft Server Converter**
+-   **Minecraft Server Converter & PackHub**
 
     ---
 
-    Automated modpack parser purging 150+ client mods, injecting server-side performance mods, and outputting Aikar-tuned dedicated server bundles.
+    Automated modpack parser purging 150+ client mods for Aikar-tuned servers, plus PackHub self-hosted packwiz manager with Modrinth/CurseForge 1-click publishing.
 
-    [View Mod Converter](apps/mc-server-converter/index.md)
+    [View Mod Converter](apps/mc-server-converter/index.md) · [View PackHub](apps/services/packhub.md)
+
+-   **ProtuBlox & Workstation Extensions**
+
+    ---
+
+    External Roblox top-bar HUD with macros, OCR code finder, and optional Qwen3-VL AI agent, alongside ProtuPlayer v1.3.5, CSRep + SIH, and Dark Extension.
+
+    [View ProtuBlox](apps/workstation/protublox.md) · [View Extensions](apps/workstation/browser-extensions.md)
+
+-   **NoteScanner & Seafile Sync**
+
+    ---
+
+    Multiplatform document scanner (Galaxy S25 Ultra APK, PWA, Electron) with direct Seafile REST uploads to `seafile.protutech.vip`.
+
+    [View NoteScanner](apps/services/notescanner.md)
 
 -   **Apple-Style Portfolio Showcase**
 

@@ -108,7 +108,16 @@ graph LR
 
 ---
 
-## 5. Navigation & Subguides
+## 5. Recent Updates (`v1.0.69` – `v1.0.76`)
+
+- **Android & iOS Builds (`v1.0.76`):** Signed Android Standard APK, Google Play Store AAB, and side-by-side Admin APK builds with synchronized iOS targets.
+- **Anti-Lockout Gateway Safety (`v1.0.75`):** Disabled automated user-token Discord scraping/auto-connect to protect accounts against automated lockouts.
+- **Discord Gateway Sync (`v1.0.71`–`v1.0.74`):** Hardened `discordClientBridge.cjs` with `op:11` zombie heartbeat watchdog, accurate `READY_SUPPLEMENTAL` and `GUILD_MEMBER_LIST_UPDATE` multi-device presence (`mobile`/`idle`/`dnd`/`online`/`offline`), live Spotify/game/streaming activity, and member nameplates/decorations.
+- **UI & Customization (`v1.0.69`–`v1.0.70`):** Single-screen preview, clean customizable ChatArea header, Group DM hover fixes, Quests & Protutech Shop views.
+
+---
+
+## 6. Navigation & Subguides
 
 - [**Services & State Machine**](modules.md): Long-polling event loop, room caching, and state synchronization.
 - [**LiveKit WebRTC & Desktop IPC**](integrations.md): Voice engine architecture, WASAPI loopback capture, and native hardware optimization.

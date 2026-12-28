@@ -66,3 +66,12 @@ This installer automatically:
 - Updates `apt` repositories and installs `python3-pip`, `xvfb`, and Chromium dependencies.
 - Sets up Python virtual environment and installs Playwright with system browser binaries.
 - Configures `systemd` daemon (`sc-automator.service`) running on boot.
+
+---
+
+## 4. Recent Updates (`v5.4.0` / Android `v1.0.1`)
+
+- **Standalone Android WebView APK (`v1.0.0`–`v1.0.1-android`):** Added dedicated locked-screen scheduler, Snapchat SSO sign-in routing, and spoofed desktop Client Hints.
+- **Push Notifications (`v5.4.0`):** Added `ntfy.sh` and Discord webhook push notifications on streak success or failure.
+- **Mobile & Headless Login Reliability:** Improved mobile typing focus, backspace forwarding, Clear Field & Send+Enter buttons, and desktop Chrome User-Agent configuration for headless Windows Chromium login.
+- **Hub Integration:** Periodic Table favicon and embedded Protutech Hub switcher.

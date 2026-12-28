@@ -76,8 +76,11 @@ The workstation maintains an array of persistent system services and daemons:
 | **TCP 54786** | `seaf-daemon.exe` | `C:\Program Files\Seafile\bin\seaf-daemon.exe` | Continuous bidirectional block-level file sync to `E:\Seafiles\Seafile` |
 | **TCP/UDP 1716, 53156** | `kdeconnectd.exe` | `WindowsApps\KDEConnect\kdeconnectd.exe` | Device pairing with Andrew's S25 Ultra (clipboard, SMS, remote control) |
 | **TCP 12000-12018** | `kryptex_*` | Kryptex Mining Suite (xmrig, SRBMiner) | Background GPU & CPU compute mining, coordinated by KryptexAutoSleep |
+| **TCP 3847** | `node.exe` | `discord-quest-auto` | Windows Discord Quest automator (proxied at `quest.home.protutech.vip`) |
+| **TCP 49152** | `node.exe` | `protutechdash` bridge | Unified v3.0 local bridge daemon & Hub cockpit (`dash.home.protutech.vip`) |
 | **IPC Pipe** | `KryptexOverlay.ps1` | `E:\AI\KryptexAutoSleep\run-overlay.vbs` | Real-idle mouse/keyboard hook and WPF companion toolbar |
 | **IPC Pipe** | `hermes-agent` | `AppData\Local\hermes\hermes-agent` | Nous Hermes autonomous task execution gateway & Kanban scheduler |
+| **DWM / SendInput** | `pythonw.exe` | `scratch\roblox-overlay` (`ProtuBlox`) | Top-bar Roblox HUD (codes, macros, anti-AFK, Qwen3-VL AI agent) |
 | **Win32 Hook** | `disable_new_desktop` | `AppData\Local\DisableNewDesktop` | Intercepts `Win + Ctrl + D` hotkey to suppress accidental desktop creation |
 
 ---
